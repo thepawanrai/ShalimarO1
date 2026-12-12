@@ -1,0 +1,21 @@
+{
+  "note": "Official brochures and construction updates are linked directly to shalimar-oneworld.com to avoid stale static PDF mirrors.",
+  "verifiedDate": "2026-12-09",
+  "brochures": {
+    "valencia-county-east-phase-2": "https://www.shalimar-oneworld.com/pdf/Valencia-County-East-II-E-brochure.pdf",
+    "valencia-towers-phase-2": "https://www.shalimar-oneworld.com/images/valencia-towers-phase-2/Valencia-Towers-Brochure-phase2.pdf",
+    "shalimar-twenty-one": "https://www.shalimar-oneworld.com/images/twenty-one/shalimar-oneworld-21-brochure.pdf",
+    "shalimar-marbella": "https://www.shalimar-oneworld.com/images/marbella/marbella_e_brochure.pdf",
+    "shalimar-pinnacle": "https://www.shalimar-oneworld.com/images/pinnacle/shalimar-pinnacle-e-brochure.pdf",
+    "shalimar-valencia-towers": "https://www.shalimar-oneworld.com/images/valencia-towers/valencia_tower_brochure.pdf",
+    "valencia-county-east": "https://www.shalimar-oneworld.com/images/valencia-county-east/valencia_county_east_brochure.pdf",
+    "whispering-woods": "https://www.shalimar-oneworld.com/images/whispering-woods/WhisperingWoods_Brochure.pdf",
+    "belvedere-suites": "https://www.shalimar-oneworld.com/images/belvederesuites/BELSUITES-BROCHURE.pdf",
+    "belvedere-court-3": "https://www.shalimar-oneworld.com/images/belvedere-court-3/belvedere_court3_brochure.pdf",
+    "valencia-county": "https://www.shalimar-oneworld.com/images/valencia-county/valencia_county_e_brochure.pdf",
+    "belvedere-court-1": "https://www.shalimar-oneworld.com/images/belvedere-court-1/Belvedere_brochure_1.pdf",
+    "shalimar-vista": null,
+    "belvedere-court-2": "https://www.shalimar-oneworld.com/images/belvedere-court-1/Belvedere_brochure_2.pdf",
+    "shalimar-business-district": "https://www.shalimar-oneworld.com/images/sbd/SBD-E-Brochure.pdf"
+  }
+}

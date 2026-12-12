@@ -1,0 +1,6 @@
+{
+  "name": "Shalimar OneWorld by GreenNest Realtors",
+  "description": "Discover residential villas, luxury apartments, Club One, and Shalimar Business District at Shalimar OneWorld, Gomti Nagar Extension, Lucknow through GreenNest Realtors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

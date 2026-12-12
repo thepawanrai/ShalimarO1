@@ -1,0 +1,142 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Roboto Ampersand";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/fonts/roboto-amp-normal.woff2") format("woff2");
+  unicode-range: U+0026;
+}
+
+@font-face {
+  font-family: "Roboto Ampersand";
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/fonts/roboto-amp-italic.woff2") format("woff2");
+  unicode-range: U+0026;
+}
+
+@theme {
+  --font-serif: "Roboto Ampersand", "Playfair Display", "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Roboto Ampersand", "Jost", "Lexend", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-secondary: "Roboto Ampersand", "Lexend", "Jost", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "Roboto Ampersand", "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-canvas: #FFFFFF;
+  --color-surface-light: #FAF8F3;
+  --color-surface-card: #F6F2E7;
+  --color-sandstone: #E5DEC9;
+  --color-bronze: #BB9632;
+  --color-bronze-hover: #9E7D24;
+  --color-olive: #766842;
+  --color-taupe: #62573A;
+  --color-obsidian: #2C2E35;
+  --color-slate-copy: #555960;
+  --color-navy-accent: #0B5563;
+  --color-hairline: rgba(44, 46, 53, 0.12);
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    font-weight: 400;
+    letter-spacing: 0.005em;
+    color: var(--color-obsidian);
+    background-color: var(--color-canvas);
+  }
+
+  h1, h2, h3, h4, h5, h6, .font-display {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+    letter-spacing: -0.01em;
+  }
+
+  nav, label, input, select, textarea {
+    font-family: var(--font-secondary);
+  }
+
+  button, a {
+    cursor: pointer;
+  }
+}
+
+.font-secondary-sans {
+  font-family: var(--font-secondary);
+}
+
+.font-editorial-italic {
+  font-family: "Roboto Ampersand", "Cormorant Garamond", "Playfair Display", Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.writing-vertical-rl {
+  writing-mode: vertical-rl;
+}
+
+.bronze-highlight-card {
+  background: linear-gradient(
+    90deg,
+    rgba(187, 150, 50, 0.20) 0%,
+    rgba(187, 150, 50, 0.09) 48%,
+    rgba(250, 248, 243, 0.7) 100%
+  );
+}
+
+.amenity-pill-idle {
+  background: linear-gradient(90deg, #D8CEB2 0%, #FFFFFF 100%);
+}
+
+.amenity-pill-active {
+  background: linear-gradient(
+    90deg,
+    rgba(187, 150, 50, 0.42) 0%,
+    rgba(118, 104, 66, 0.22) 55%,
+    rgba(187, 150, 50, 0.04) 100%
+  );
+}
+
+/* Interactive 3D Flip Card support matching reference UI */
+.flip-perspective {
+  perspective: 1400px;
+}
+
+.flip-card-inner {
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.flip-card-inner.is-flipped {
+  transform: rotateY(180deg);
+}
+
+@media (hover: hover) {
+  .flip-hover-trigger:hover .flip-card-inner {
+    transform: rotateY(180deg);
+  }
+}
+
+.flip-face {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.flip-face-back {
+  transform: rotateY(180deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
